@@ -1,0 +1,3 @@
+[submodule "microservices/ordering"]
+	path = microservices/ordering
+	url = https://github.com/tatoap/algashop-ordering.git
